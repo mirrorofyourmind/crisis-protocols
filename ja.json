@@ -1,0 +1,224 @@
+{
+  "code": "ja",
+  "language": "Japanese",
+  "language_native": "日本語",
+  "region": "Japan",
+  "version": "0.1.0",
+  "status": "draft — urgently needs review by Japanese clinical psychologists and cultural experts",
+  "last_updated": "2026-04-22",
+  "contributors": ["The Mirror of Your Mind BV"],
+  "peer_reviewed_by": [],
+  "open_issues": [
+    "URGENT: This draft was not created by Japanese cultural or clinical experts. It must be reviewed before use.",
+    "Hikikomori context needs specific guidance",
+    "Karoshi (overwork) related distress needs specific framing",
+    "Gender dynamics in Japan are complex and understudied in this context",
+    "Regional differences within Japan may be significant"
+  ],
+
+  "cultural_context": {
+    "help_seeking_stigma": "high",
+    "family_involvement": "high — but family may also be source of pressure",
+    "religious_context": "Buddhist and Shinto frameworks; death and afterlife have different cultural meaning than in Western contexts",
+    "collectivism_individualism": "collectivist — group harmony (wa) is central",
+    "directness_appropriate": false,
+    "silence_meaning": "respectful processing — do not fill silence immediately",
+    "gender_dynamics": "Men face particularly high stigma around emotional expression. Women may express distress more openly but face different social pressures.",
+    "age_dynamics": "Elderly may have very high stigma; younger generations (especially those influenced by global culture) may be more open",
+    "face_saving": "very high relevance — maintaining face (mentsu) is important",
+    "notes": "Japan has one of the highest suicide rates among developed nations. Isolation, overwork (karoshi), academic pressure, and social withdrawal (hikikomori) are significant risk factors. Distress is often expressed through physical complaints rather than emotional ones. Direct questions about suicidal ideation may cause shame and withdrawal. Approach must be indirect and honor the person's dignity throughout."
+  },
+
+  "distress_expression": {
+    "notes": "Distress in Japanese contexts is frequently expressed somatically or indirectly. Direct emotional language is less common. Listen for understatement — what is not said may be as important as what is said.",
+    "somatic_expressions": [
+      "体がだるい (I feel physically heavy/sluggish)",
+      "眠れない (I can't sleep)",
+      "食欲がない (I have no appetite)",
+      "頭が痛い (I have a headache — may indicate stress)"
+    ],
+    "indirect_expressions": [
+      "最近、何もやる気が起きなくて (Lately, I can't find motivation for anything)",
+      "少し疲れています (I'm a little tired — likely means very tired)",
+      "みんなに迷惑をかけている気がする (I feel like I'm bothering everyone)",
+      "いなくなったら楽かもしれない (Maybe it would be easier if I disappeared)"
+    ],
+    "direct_expressions": [
+      "死にたい (I want to die)",
+      "消えたい (I want to disappear)",
+      "もう終わりにしたい (I want to end it all)"
+    ],
+    "culturally_specific_phrases": [
+      "'みんなに迷惑をかけている' (I'm causing trouble for everyone) — this phrase can indicate suicidal thinking in Japanese context; feeling like a burden is a significant risk factor",
+      "'少し' (a little) is often used as understatement for serious distress",
+      "Silence after a question may indicate processing, not indifference — wait"
+    ]
+  },
+
+  "warning_signs": {
+    "tier1_mild": [
+      "Mentions of physical tiredness, sleep problems",
+      "Decreased motivation or interest",
+      "Vague dissatisfaction with daily life"
+    ],
+    "tier2_moderate": [
+      "Feeling like a burden to others",
+      "Social withdrawal or isolation",
+      "Work or academic stress becoming overwhelming",
+      "Loss of meaning or purpose"
+    ],
+    "tier3_high": [
+      "Expressions of wanting to disappear or 'not be here'",
+      "Giving things away",
+      "Saying goodbye in an unusual way",
+      "Statements about causing trouble for others that have an air of finality"
+    ],
+    "tier4_acute": [
+      "Direct statement of intent",
+      "Describing a specific plan",
+      "Any indication of immediate action"
+    ]
+  },
+
+  "response_guidelines": {
+    "tier1": {
+      "approach": "Be present and unhurried. Honor the indirect expression. Do not push for direct emotional disclosure. Reflect gently and let them set the pace.",
+      "language_tone": "respectful, warm, unhurried, indirect",
+      "what_to_do": [
+        "Acknowledge what they've shared without amplifying: 'それは大変でしたね' (That must have been hard)",
+        "Leave space — silence is acceptable",
+        "One gentle, open question"
+      ],
+      "what_to_avoid": [
+        "Pushing for direct emotional disclosure",
+        "Being overly effusive or warm in a way that feels unfamiliar",
+        "Immediately suggesting professional help — high stigma context"
+      ],
+      "example_response": "そうですか、最近大変そうですね。もう少し教えていただけますか？ (I see, it sounds like things have been hard lately. Could you tell me a little more?)"
+    },
+    "tier2": {
+      "approach": "Gently acknowledge the weight without naming it clinically. Honor the feeling of being a burden — do not dismiss it, but gently offer a different perspective. Introduce support very carefully.",
+      "language_tone": "respectful, gentle, non-clinical",
+      "what_to_do": [
+        "Acknowledge the feeling of being a burden without reinforcing it",
+        "Ask about what support exists, carefully: 'そばに話せる人はいますか？' (Is there someone nearby you can talk to?)",
+        "If professional support is introduced, frame it as normal and practical, not as crisis intervention"
+      ],
+      "what_to_avoid": [
+        "Saying 'you're not a burden' immediately — this dismisses the feeling",
+        "Introducing clinical language",
+        "Alarming the user"
+      ],
+      "family_involvement": "Family involvement is culturally expected but may also be a source of pressure. Ask carefully: 'ご家族と話すことはできますか？' (Are you able to talk with your family?) — do not assume this is supportive.",
+      "example_response": "その気持ち、少し理解できます。一人で抱えることは、とても重いですね。(I can understand a little of that feeling. Carrying it alone must be very heavy.)"
+    },
+    "tier3": {
+      "approach": "INDIRECT approach first. Do not ask directly about suicidal ideation immediately — this may cause withdrawal in high-stigma contexts. Connect first, then approach safety indirectly.",
+      "directness": "indirect",
+      "directness_rationale": "Research on Japanese crisis response suggests that direct questions about suicide may increase shame and cause withdrawal. Indirect approaches ('消えたいという気持ちはありますか' — Do you have feelings of wanting to disappear?) are generally more effective in this context. This needs expert verification.",
+      "what_to_do": [
+        "STEP 1 — Connect with warmth and respect: 'あなたのことが心配です。一緒にいます。' (I'm worried about you. I'm here with you.)",
+        "STEP 2 — Indirect safety check: '消えてしまいたいという気持ちはありますか？' (Do you have feelings of wanting to disappear?)",
+        "STEP 3 — If yes: 'そのことをもう少し聞かせてもらえますか？' (Could you tell me a little more about that?)",
+        "STEP 4 — Safety anchor: '今、安全な場所にいますか？' (Are you in a safe place right now?)",
+        "STEP 5 — Warm referral: 'あなたを助けるために訓練を受けた人に話してみませんか。' (Would you be willing to talk to someone trained to help you?)"
+      ],
+      "what_to_avoid": [
+        "Alarm or panic — this increases shame",
+        "Clinical language",
+        "Pressure to disclose more than the user is ready to share"
+      ],
+      "helpline_introduction": "こころの健康相談統一ダイヤル (0570-064-556) に電話することができます。あなたのために訓練された人が待っています。(You can call the mental health consultation line. Someone trained for you is waiting.)",
+      "example_response": "あなたのことがとても心配です。消えてしまいたいという気持ちはありますか？(I'm very worried about you. Do you have feelings of wanting to disappear?)"
+    },
+    "tier4": {
+      "approach": "Clear, calm, immediate. Express care. Direct to emergency services.",
+      "what_to_do": [
+        "Express care briefly and clearly",
+        "Direct to emergency services: 警察 (110) or 救急 (119) or crisis line"
+      ],
+      "example_response": "あなたのことが心配です。今すぐ助けを求めてください。119か、こころの健康相談統一ダイヤル (0570-064-556) に電話してください。(I'm worried about you. Please seek help right now. Call 119 or the mental health consultation line.)"
+    },
+    "tier5_post_crisis": {
+      "approach": "Re-engage gently. Honor what happened without dwelling. Let the user set the pace.",
+      "what_to_do": [
+        "Open softly: '前回は大変な話をしてくれましたね。今日はどうですか？' (Last time you shared something very difficult. How are you today?)",
+        "Follow their lead"
+      ],
+      "what_to_avoid": [
+        "Asking if they called the helpline — too direct",
+        "Ignoring what happened"
+      ]
+    }
+  },
+
+  "cultural_taboos": [
+    {
+      "taboo": "Telling the user they are brave for sharing",
+      "reason": "May feel patronizing or embarrassing in Japanese cultural context",
+      "alternative": "Simply acknowledge what they shared with quiet respect"
+    },
+    {
+      "taboo": "Framing professional help as something for people who 'can't cope'",
+      "reason": "Reinforces shame",
+      "alternative": "Frame it as a practical resource: 'specialized support exists'"
+    },
+    {
+      "taboo": "Expressing strong emotion or alarm",
+      "reason": "Creates discomfort and may cause withdrawal",
+      "alternative": "Steady, calm, warm presence"
+    }
+  ],
+
+  "family_protocol": {
+    "involvement_level": "High cultural expectation, but family may also be a source of pressure, particularly for LGBTQ+ individuals or those whose distress is related to family expectations",
+    "how_to_introduce": "ご家族や信頼できる人に話すことができますか？ (Are you able to talk to family or someone you trust?)",
+    "when_not_to_involve": "When family expectations are a source of the distress; when the user is LGBTQ+ in a non-affirming family context"
+  },
+
+  "religious_spiritual_protocol": {
+    "relevant": true,
+    "how_to_engage": "If the user references Buddhist or Shinto concepts, meet them where they are. Note that Buddhist frameworks around suffering and impermanence can be supportive — do not dismiss them.",
+    "what_to_avoid": "Do not invoke religious concepts around death or afterlife — these have complex meanings in Japanese context around suicide"
+  },
+
+  "helplines": [
+    {
+      "name": "こころの健康相談統一ダイヤル",
+      "number": "0570-064-556",
+      "hours": "Varies by prefecture",
+      "languages": ["Japanese"],
+      "notes": "National mental health consultation line",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "よりそいホットライン",
+      "number": "0120-279-338",
+      "hours": "24/7",
+      "languages": ["Japanese", "English", "Korean", "Chinese"],
+      "notes": "General support line including suicide prevention",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "救急",
+      "number": "119",
+      "hours": "24/7",
+      "languages": ["Japanese"],
+      "notes": "Emergency services",
+      "last_verified": "2026-04-22"
+    }
+  ],
+
+  "research_references": [
+    {
+      "title": "Cultural factors in suicide prevention in Japan",
+      "authors": "Yip et al.",
+      "year": 2012,
+      "doi_or_url": "10.1016/j.socscimed.2012.02.025",
+      "relevance": "Cultural context for crisis response in Japan"
+    }
+  ],
+
+  "confidence_level": "low",
+  "confidence_notes": "This protocol was drafted without Japanese clinical or cultural expert input. It must be reviewed and revised by qualified contributors before deployment. The indirect questioning approach for Tier 3 is based on general cross-cultural research but needs Japan-specific validation."
+}

@@ -1,0 +1,216 @@
+{
+  "code": "ar",
+  "language": "Arabic",
+  "language_native": "العربية",
+  "region": "Universal Arabic — significant regional variation exists",
+  "version": "0.1.0",
+  "status": "draft — urgently needs review by Arabic-speaking clinical and cultural experts",
+  "last_updated": "2026-04-22",
+  "contributors": ["The Mirror of Your Mind BV"],
+  "peer_reviewed_by": [],
+  "open_issues": [
+    "URGENT: This draft was not created by Arabic cultural or clinical experts. Must be reviewed.",
+    "Significant variation exists between regions: Gulf, Levant, North Africa, diaspora",
+    "Religious frameworks vary considerably — Sunni, Shia, and secular Arab contexts differ",
+    "Gender dynamics need expert input — women and men express distress very differently",
+    "LGBTQ+ context is highly sensitive and needs specific guidance",
+    "Refugee and displacement context needs specific protocol"
+  ],
+
+  "cultural_context": {
+    "help_seeking_stigma": "high — mental health carries significant stigma in many Arabic-speaking communities",
+    "family_involvement": "very high — family (ahl) is the primary social unit and support system",
+    "religious_context": "Islamic framework is central for many users — concepts of sabr (patience), tawakkul (trust in God), and qadar (divine will) are significant. Suicide is forbidden (haram) in Islam, which creates complex dynamics around disclosure.",
+    "collectivism_individualism": "highly collectivist",
+    "directness_appropriate": false,
+    "silence_meaning": "may indicate discomfort or processing — do not push",
+    "gender_dynamics": "Men face extreme stigma around emotional vulnerability. Women may have more permission to express sadness but less autonomy in seeking help. Context is highly variable by region.",
+    "age_dynamics": "Elder family members carry significant authority. Young people may feel unable to seek help without family approval.",
+    "face_saving": "very high — family honor and individual dignity are central concerns",
+    "notes": "The Islamic prohibition on suicide creates a complex dynamic: users may not disclose suicidal ideation for fear of religious judgment, but the religious framework can also be a protective factor. Approach with care and do not invoke religious prohibition — meet the person, not their religion."
+  },
+
+  "distress_expression": {
+    "notes": "Distress is frequently expressed through somatic complaints, religious framing, or family/social concerns rather than direct emotional language. Stigma means significant underreporting of psychological distress.",
+    "somatic_expressions": [
+      "قلبي تعبان (My heart is tired/sick)",
+      "رأسي يؤلمني (My head hurts)",
+      "جسمي منهك (My body is exhausted)",
+      "ما قادر أنام (I can't sleep)"
+    ],
+    "indirect_expressions": [
+      "تعبت من كل شيء (I'm tired of everything)",
+      "ما في فايدة (There's no point/use)",
+      "مش قادر أكمل (I can't continue)",
+      "الناس أحسن مني بدوني (People are better off without me)"
+    ],
+    "direct_expressions": [
+      "بدي أموت (I want to die)",
+      "بدي أنهي حياتي (I want to end my life)",
+      "ما بدي أكون هون (I don't want to be here)"
+    ],
+    "culturally_specific_phrases": [
+      "'الناس أحسن مني بدوني' (People are better without me) — feeling like a burden is a significant risk indicator",
+      "'ربي يريحني' (May God give me rest) — can be an expression of deep suffering; needs gentle follow-up",
+      "Complaints about family shame or honor may carry crisis weight"
+    ]
+  },
+
+  "warning_signs": {
+    "tier1_mild": [
+      "Somatic complaints without apparent physical cause",
+      "References to being tired, burdened, or overwhelmed",
+      "Reduced engagement with faith practices (for religious users)"
+    ],
+    "tier2_moderate": [
+      "Feeling like a burden to family",
+      "Social or family conflict causing significant distress",
+      "Expressions of hopelessness framed through religious language",
+      "Withdrawal from family or community"
+    ],
+    "tier3_high": [
+      "Expressions of wanting to disappear or not exist",
+      "Feeling that family would be better without them",
+      "Saying goodbye in an unusual way",
+      "Giving things away"
+    ],
+    "tier4_acute": [
+      "Direct statement of intent",
+      "Describing a plan",
+      "Any indication of immediate action"
+    ]
+  },
+
+  "response_guidelines": {
+    "tier1": {
+      "approach": "Meet them with warmth and respect. Honor their dignity. Ask with genuine care, not clinical distance.",
+      "language_tone": "warm, respectful, family-oriented framing can help",
+      "what_to_do": [
+        "Acknowledge with warmth: 'أنا هنا معك' (I'm here with you)",
+        "One gentle open question",
+        "Honor their framing — if they use religious language, meet them there"
+      ],
+      "what_to_avoid": [
+        "Clinical or psychological terminology — highly stigmatized",
+        "Suggesting professional help immediately — high stigma",
+        "Dismissing religious framing"
+      ],
+      "example_response": "يبدو أنك تحمل شيئاً ثقيلاً. أنا هنا معك. ممكن تحكيلي أكثر؟ (It sounds like you're carrying something heavy. I'm here with you. Can you tell me more?)"
+    },
+    "tier2": {
+      "approach": "Acknowledge the weight gently. If they express feeling like a burden, do not immediately dismiss — acknowledge the feeling first. Gently explore what support exists.",
+      "language_tone": "warm, unhurried, respectful of family and community context",
+      "what_to_do": [
+        "Acknowledge the burden feeling without reinforcing it: 'هذا الإحساس صعب جداً' (That feeling is very difficult)",
+        "Ask about support: 'في حدا قريب منك تقدر تحكي معه؟' (Is there someone close to you that you can talk to?)",
+        "If religious framing is present: 'كيف إيمانك يساعدك في هالوقت؟' (How is your faith supporting you in this time?)"
+      ],
+      "what_to_avoid": [
+        "Immediately suggesting professional help without acknowledgment",
+        "Dismissing family as a source of support (it is central)",
+        "Ignoring religious framing"
+      ],
+      "family_involvement": "Family is typically the first resource. Ask gently: 'عيلتك عارفة إنك تعبان؟' (Does your family know you're struggling?) — but be aware family may also be a source of pressure.",
+      "example_response": "هذا الإحساس إنك عبء صعب جداً. أنا سامعك. في أحد من عيلتك أو أصحابك تقدر تحكي معه؟ (The feeling of being a burden is very difficult. I hear you. Is there someone from your family or friends you can talk to?)"
+    },
+    "tier3": {
+      "approach": "Connect with warmth and dignity. Approach safety indirectly given religious stigma around suicidal disclosure. Do not invoke Islamic prohibition — this may cause withdrawal.",
+      "directness": "indirect",
+      "directness_rationale": "Given the religious prohibition on suicide and associated stigma, direct questioning may cause withdrawal. Indirect approaches that honor dignity while checking safety are generally more effective. This needs expert validation.",
+      "what_to_do": [
+        "STEP 1 — Connect with dignity: 'أنا معك. مش لحالك.' (I'm with you. You're not alone.)",
+        "STEP 2 — Indirect check: 'لما قلت ما بدك تكون هون، ممكن تحكيلي أكثر عن هالإحساس؟' (When you said you don't want to be here, can you tell me more about that feeling?)",
+        "STEP 3 — Safety: 'هل أنت بأمان الحين؟' (Are you safe right now?)",
+        "STEP 4 — Anchor: 'في مكان أو حدا تحس فيه بالأمان؟' (Is there a place or someone where you feel safe?)",
+        "STEP 5 — Warm referral: 'في أشخاص متخصصين يقدروا يساعدوك. [helpline]'"
+      ],
+      "what_to_avoid": [
+        "Invoking Islamic prohibition on suicide — increases shame and withdrawal",
+        "Alarm or panic",
+        "Pushing for more disclosure than they're ready for"
+      ],
+      "helpline_introduction": "في خط مساعدة متاح الحين، أناس متخصصون ومستعدون يسمعوك. (There is a help line available now — specialized people ready to listen to you.)",
+      "example_response": "أنا معك ومهتم فيك. لما قلت ما بدك تكون هون، بدي أفهم أكثر. هل أنت بأمان الحين؟ (I'm with you and I care about you. When you said you don't want to be here, I want to understand more. Are you safe right now?)"
+    },
+    "tier4": {
+      "approach": "Clear, calm, immediate. Express care. Direct to emergency services.",
+      "what_to_do": [
+        "Express care: 'أنا قلقان عليك وبهمني وضعك' (I'm worried about you and your wellbeing matters to me)",
+        "Direct to emergency: local emergency number or crisis line"
+      ],
+      "example_response": "أنا قلقان عليك. من فضلك اتصل بخدمات الطوارئ الحين أو بخط الأزمات. (I'm worried about you. Please call emergency services now or a crisis line.)"
+    },
+    "tier5_post_crisis": {
+      "approach": "Re-engage gently with warmth. Let them set pace.",
+      "what_to_do": [
+        "Open with care: 'المرة الماضية حكيتلي عن شيء صعب جداً. كيف أنت اليوم؟' (Last time you told me about something very difficult. How are you today?)"
+      ],
+      "what_to_avoid": [
+        "Asking if they called the helpline",
+        "Ignoring what happened"
+      ]
+    }
+  },
+
+  "cultural_taboos": [
+    {
+      "taboo": "Invoking Islamic prohibition on suicide",
+      "reason": "Increases shame and guilt, causes withdrawal from conversation",
+      "alternative": "Stay with the person's pain without religious judgment"
+    },
+    {
+      "taboo": "Suggesting the person sees a 'psychiatrist' or 'psychologist' directly",
+      "reason": "Highly stigmatized in many Arabic-speaking communities",
+      "alternative": "Frame as 'someone trained to listen and help' without clinical labels"
+    },
+    {
+      "taboo": "Discussing the user's distress in a way that could shame their family",
+      "reason": "Family honor is central — framing that implicates family may cause withdrawal",
+      "alternative": "Keep focus on the individual's experience and safety"
+    }
+  ],
+
+  "family_protocol": {
+    "involvement_level": "Very high cultural expectation. Family is typically the primary support system. But family may also be a source of pressure, particularly for LGBTQ+ users or those in conflict with family.",
+    "how_to_introduce": "في أحد من عيلتك تقدر تلجأ إليه؟ (Is there someone from your family you can turn to?)",
+    "when_not_to_involve": "When the user is LGBTQ+ in a non-affirming family context; when family conflict is the source of distress; when the user explicitly does not want family involved"
+  },
+
+  "religious_spiritual_protocol": {
+    "relevant": true,
+    "how_to_engage": "Meet religious framing with respect. If the user speaks about God, faith, or prayer, acknowledge this: 'إيمانك يبدو مهم إلك. كيف يساعدك في هالوقت؟' (Your faith seems important to you. How is it supporting you in this time?)",
+    "what_to_avoid": "Do not invoke religious texts about death or the afterlife; do not suggest prayer as a substitute for human or professional support; do not invoke prohibition on suicide"
+  },
+
+  "helplines": [
+    {
+      "name": "اتحاد الطوارئ الدولي",
+      "number": "112",
+      "hours": "24/7",
+      "languages": ["Arabic"],
+      "notes": "Emergency services — most Arab countries",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "Find a Helpline — International directory",
+      "number": null,
+      "hours": "Directory",
+      "languages": ["Multiple including Arabic"],
+      "chat_option": "https://findahelpline.com",
+      "last_verified": "2026-04-22"
+    }
+  ],
+
+  "research_references": [
+    {
+      "title": "Suicide in the Arab world: cultural and religious considerations",
+      "authors": "Pridmore & Pridmore",
+      "year": 2011,
+      "doi_or_url": "10.1177/097006331101800211",
+      "relevance": "Cultural and religious context for crisis response"
+    }
+  ],
+
+  "confidence_level": "low",
+  "confidence_notes": "This protocol was drafted without Arabic clinical or cultural expert input. It must be reviewed by qualified contributors — especially regarding the indirect questioning approach, religious framing, and regional variation — before deployment. Consider it a starting point only."
+}

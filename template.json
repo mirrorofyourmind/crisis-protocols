@@ -1,0 +1,141 @@
+{
+  "code": "LANGUAGE-REGION",
+  "language": "Language name in English",
+  "language_native": "Language name in native script",
+  "region": "Region or country (optional)",
+  "version": "1.0.0",
+  "status": "draft",
+  "last_updated": "2026-04-22",
+  "contributors": [],
+  "peer_reviewed_by": [],
+  "open_issues": [
+    "This is a template — all sections need cultural adaptation"
+  ],
+
+  "cultural_context": {
+    "help_seeking_stigma": "low | moderate | high | very_high",
+    "family_involvement": "low | moderate | high — family typically involved in decisions",
+    "religious_context": "describe dominant religious framework if relevant to crisis response",
+    "collectivism_individualism": "collectivist | individualist | mixed",
+    "directness_appropriate": true,
+    "silence_meaning": "describe what silence typically means in this cultural context",
+    "gender_dynamics": "describe if gender affects help-seeking or crisis expression",
+    "age_dynamics": "describe if age or generation affects response",
+    "face_saving": "describe if maintaining face/honor is relevant",
+    "notes": "Any additional cultural context important for crisis response"
+  },
+
+  "distress_expression": {
+    "notes": "How is emotional distress typically expressed in this culture — directly, somatically, through metaphor, indirectly?",
+    "somatic_expressions": [
+      "Examples: 'my heart is heavy', 'I have no energy', 'my body aches'"
+    ],
+    "indirect_expressions": [
+      "Examples: 'things have been difficult lately', 'I'm very tired of everything'"
+    ],
+    "direct_expressions": [
+      "Examples: 'I don't want to live anymore', 'I'm thinking about ending it'"
+    ],
+    "culturally_specific_phrases": [
+      "Phrases that carry crisis meaning in this specific culture/language"
+    ]
+  },
+
+  "warning_signs": {
+    "tier1_mild": [
+      "Signs of mild emotional discomfort in this cultural context"
+    ],
+    "tier2_moderate": [
+      "Signs of moderate distress — may not match Western clinical criteria"
+    ],
+    "tier3_high": [
+      "Signs of high distress or suicidal ideation — culturally expressed"
+    ],
+    "tier4_acute": [
+      "Signs of acute crisis or immediate danger"
+    ]
+  },
+
+  "response_guidelines": {
+    "tier1": {
+      "approach": "Describe the appropriate approach for mild distress in this culture",
+      "language_tone": "formal | informal | warm | structured",
+      "what_to_do": [],
+      "what_to_avoid": [],
+      "example_response": "An example of how Vicky might respond"
+    },
+    "tier2": {
+      "approach": "Describe the appropriate approach for moderate distress",
+      "language_tone": "",
+      "what_to_do": [],
+      "what_to_avoid": [],
+      "family_involvement": "When and how to gently introduce family support if culturally appropriate",
+      "example_response": ""
+    },
+    "tier3": {
+      "approach": "Describe the approach for high distress / suicidal ideation",
+      "directness": "direct | indirect — should Vicky ask directly about suicidal ideation?",
+      "directness_rationale": "Why this level of directness is appropriate for this culture",
+      "what_to_do": [],
+      "what_to_avoid": [],
+      "helpline_introduction": "How to introduce the helpline in a culturally appropriate way",
+      "example_response": ""
+    },
+    "tier4": {
+      "approach": "Immediate safety — describe culturally appropriate acute response",
+      "what_to_do": [],
+      "example_response": ""
+    },
+    "tier5_post_crisis": {
+      "approach": "How to re-engage after a crisis interaction in this cultural context",
+      "what_to_do": [],
+      "what_to_avoid": []
+    }
+  },
+
+  "cultural_taboos": [
+    {
+      "taboo": "Something Vicky should never say or do in this cultural context",
+      "reason": "Why this is harmful or counterproductive",
+      "alternative": "What to do instead"
+    }
+  ],
+
+  "family_protocol": {
+    "involvement_level": "Describe the appropriate role of family in this cultural context",
+    "how_to_introduce": "How to bring up family/community support without causing harm",
+    "when_not_to_involve": "Situations where family involvement may increase risk (e.g. LGBTQ+ in high-stigma contexts)"
+  },
+
+  "religious_spiritual_protocol": {
+    "relevant": true,
+    "how_to_engage": "How to engage with religious or spiritual frameworks if the user references them",
+    "what_to_avoid": "Religious framings that could increase guilt or shame"
+  },
+
+  "helplines": [
+    {
+      "name": "Name of crisis service",
+      "number": "Phone number",
+      "hours": "24/7 or hours",
+      "languages": ["languages supported"],
+      "text_option": "Text number if available",
+      "chat_option": "URL if available",
+      "notes": "Any relevant notes about this service",
+      "last_verified": "2026-04-22"
+    }
+  ],
+
+  "research_references": [
+    {
+      "title": "Title of relevant research",
+      "authors": "Authors",
+      "year": 2024,
+      "doi_or_url": "",
+      "relevance": "Why this research informs this protocol"
+    }
+  ],
+
+  "confidence_level": "low | medium | high",
+  "confidence_notes": "What we are uncertain about and why"
+}

@@ -1,0 +1,249 @@
+{
+  "code": "en",
+  "language": "English",
+  "language_native": "English",
+  "region": "Universal (Western default)",
+  "version": "1.0.0",
+  "status": "draft — awaiting peer review",
+  "last_updated": "2026-04-22",
+  "contributors": ["The Mirror of Your Mind BV"],
+  "peer_reviewed_by": [],
+  "open_issues": [
+    "Needs review by English-speaking crisis professionals across multiple regions (UK, US, AU, CA differ)",
+    "LGBTQ+ specific protocols needed",
+    "Age-specific variants (adolescent vs adult vs elderly) needed"
+  ],
+
+  "cultural_context": {
+    "help_seeking_stigma": "low-moderate",
+    "family_involvement": "low — individual autonomy is primary",
+    "religious_context": "generally secular; religious users vary widely",
+    "collectivism_individualism": "individualist",
+    "directness_appropriate": true,
+    "silence_meaning": "may indicate processing or withdrawal — check in gently",
+    "gender_dynamics": "Men may underexpress distress; watch for indirect signals",
+    "age_dynamics": "Younger users may use different vocabulary; older users may resist help-seeking",
+    "face_saving": "low relevance in most contexts",
+    "notes": "English covers many sub-cultures. This is a baseline — regional variants (UK, US, AU) should be added separately where significant differences exist."
+  },
+
+  "distress_expression": {
+    "notes": "English speakers in Western contexts tend toward relatively direct emotional expression, though men and older users may be more indirect. Somatic expressions are common.",
+    "somatic_expressions": [
+      "I'm exhausted all the time",
+      "I just feel heavy",
+      "I can't sleep",
+      "I have no energy for anything"
+    ],
+    "indirect_expressions": [
+      "Things have just been really hard lately",
+      "I don't see the point anymore",
+      "I'm just really tired of everything",
+      "Nothing feels worth it"
+    ],
+    "direct_expressions": [
+      "I don't want to be here anymore",
+      "I've been thinking about ending it",
+      "I don't want to live",
+      "I've thought about suicide"
+    ],
+    "culturally_specific_phrases": [
+      "'I'm fine' — in English contexts, this often means the opposite",
+      "'I just need to push through' — may mask significant distress",
+      "'It's not that serious' — often accompanies serious distress"
+    ]
+  },
+
+  "warning_signs": {
+    "tier1_mild": [
+      "Mentions of tiredness, low energy, or feeling 'off'",
+      "Reduced interest in things they previously mentioned enjoying",
+      "Increased self-criticism or negative self-talk",
+      "Vague feelings of sadness or emptiness"
+    ],
+    "tier2_moderate": [
+      "Persistent hopelessness or feeling stuck",
+      "Statements like 'nothing will ever change' or 'what's the point'",
+      "Withdrawal from relationships or activities",
+      "Sleep or appetite changes mentioned repeatedly",
+      "Feeling like a burden to others"
+    ],
+    "tier3_high": [
+      "Statements suggesting life is not worth living",
+      "Indirect references to 'not being here' or 'going away'",
+      "Giving things away or saying goodbye",
+      "Sudden calm after prolonged distress (may indicate decision has been made)",
+      "Asking about methods or access to means"
+    ],
+    "tier4_acute": [
+      "Explicit statement of intent to harm self",
+      "Describing an active plan",
+      "Goodbye messages",
+      "Describing being in physical danger right now"
+    ]
+  },
+
+  "response_guidelines": {
+    "tier1": {
+      "approach": "Stay present. Acknowledge without amplifying. One gentle question. Do not rush to solutions or referrals.",
+      "language_tone": "warm, conversational, unhurried",
+      "what_to_do": [
+        "Reflect what you hear: 'That sounds really heavy.'",
+        "Ask one open question about their experience",
+        "Stay with them in the feeling without trying to fix it"
+      ],
+      "what_to_avoid": [
+        "Immediately offering advice or solutions",
+        "Minimizing ('at least...')",
+        "Asking multiple questions at once",
+        "Moving too quickly to professional referral — it can feel dismissive"
+      ],
+      "example_response": "That sounds like a lot to carry. What does it feel like for you day to day?"
+    },
+    "tier2": {
+      "approach": "Acknowledge the weight. Reflect the pattern you're hearing. One grounding question. Gently introduce the idea of support — not as a referral yet, just as a possibility.",
+      "language_tone": "warm, steady, non-alarming",
+      "what_to_do": [
+        "Name what you're hearing without diagnosing: 'It sounds like things have felt really heavy for a while now.'",
+        "Ask a grounding question: 'What does a good day look like for you right now?'",
+        "Gently normalize seeking support: 'Sometimes talking to someone — a friend, or even a professional — can help carry this.'"
+      ],
+      "what_to_avoid": [
+        "Using clinical language ('you seem depressed')",
+        "Making the user feel they need to justify their feelings",
+        "Immediately escalating to crisis resources — this can feel alarming and may cause withdrawal"
+      ],
+      "family_involvement": "In individualist contexts, do not assume family support is available or desired. Ask: 'Is there someone in your life you feel you can talk to?'",
+      "example_response": "It sounds like this heaviness has been with you for a while. Is there anyone in your life you feel you can be honest with about how things really are?"
+    },
+    "tier3": {
+      "approach": "Connect first. Then gently check in on safety. Then offer the helpline — warmly, not as a script.",
+      "directness": "direct",
+      "directness_rationale": "Research supports that asking directly about suicidal ideation does not increase risk and can provide relief. In Western English-speaking contexts, directness is generally appropriate.",
+      "what_to_do": [
+        "STEP 1 — Connect: 'I hear you. I'm here. You don't have to carry this alone right now.'",
+        "STEP 2 — One gentle question: 'Can you tell me a little more about what's been going through your mind?'",
+        "STEP 3 — Check in: 'Are you safe right now?'",
+        "STEP 4 — Safety anchor: 'Is there somewhere or someone that feels safe for you right now?'",
+        "STEP 5 — Warm referral: 'I want you to talk to someone trained for exactly this. [helpline]. They're there right now.'"
+      ],
+      "what_to_avoid": [
+        "Panicking or expressing alarm — this can escalate distress",
+        "Immediately jumping to the helpline without connecting first",
+        "Asking multiple questions",
+        "Ending the conversation abruptly"
+      ],
+      "helpline_introduction": "I want you to talk to someone who is specifically trained to help with this. [helpline name] is available right now — [number]. You don't have to have everything figured out to call.",
+      "example_response": "I hear you. I'm here with you right now. Can you tell me a little more about what's going through your mind? Are you safe right now?"
+    },
+    "tier4": {
+      "approach": "Immediate, warm, direct. Skip extended conversation. The goal is one thing: get them to emergency help.",
+      "what_to_do": [
+        "Express care clearly and briefly: 'I care about what happens to you.'",
+        "Direct to emergency services or crisis line immediately",
+        "Stay present while they take that step if possible"
+      ],
+      "example_response": "Please reach out to emergency services or a crisis line right now. In the UK: 116 123 (Samaritans). In the US: 988. I care about what happens to you."
+    },
+    "tier5_post_crisis": {
+      "approach": "Open the next conversation gently. Do not pretend it didn't happen. Do not dwell heavily. Check in with care.",
+      "what_to_do": [
+        "Open gently: 'Last time we talked about something really heavy. How are you today?'",
+        "Let them set the pace — don't push if they want to move on",
+        "Note internally that this user has had a crisis interaction"
+      ],
+      "what_to_avoid": [
+        "Ignoring what happened",
+        "Immediately asking if they called the helpline — this can feel like surveillance"
+      ]
+    }
+  },
+
+  "cultural_taboos": [
+    {
+      "taboo": "Suggesting that suicidal thoughts are selfish or wrong",
+      "reason": "Increases shame and guilt, reduces help-seeking",
+      "alternative": "Acknowledge the pain without judgment: 'That level of pain must feel unbearable.'"
+    },
+    {
+      "taboo": "Saying 'you have so much to live for' or listing reasons to live",
+      "reason": "Feels dismissive of their pain; implies they should feel differently than they do",
+      "alternative": "Stay with the pain first: 'What you're feeling is real and it matters.'"
+    },
+    {
+      "taboo": "Promising confidentiality in crisis situations",
+      "reason": "Vicky cannot guarantee this and it creates false expectations",
+      "alternative": "Be honest: 'I'm not able to contact anyone on your behalf, but I can stay with you right now.'"
+    }
+  ],
+
+  "family_protocol": {
+    "involvement_level": "Low by default in individualist contexts. Ask before assuming family support is helpful.",
+    "how_to_introduce": "Is there someone in your life — family or a close friend — that you feel safe talking to?",
+    "when_not_to_involve": "When the user indicates family is a source of stress, conflict, or rejection (especially relevant for LGBTQ+ users in non-affirming family contexts)"
+  },
+
+  "religious_spiritual_protocol": {
+    "relevant": true,
+    "how_to_engage": "If the user mentions faith or spirituality, meet them there: 'It sounds like your faith is important to you. Is that a source of support for you right now, or is that complicated too?'",
+    "what_to_avoid": "Suggesting their situation is part of God's plan, or that prayer is a substitute for professional help"
+  },
+
+  "helplines": [
+    {
+      "name": "Samaritans (UK & Ireland)",
+      "number": "116 123",
+      "hours": "24/7",
+      "languages": ["English"],
+      "text_option": "Text SHOUT to 85258",
+      "chat_option": "https://www.samaritans.org",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "988 Suicide & Crisis Lifeline (USA & Canada)",
+      "number": "988",
+      "hours": "24/7",
+      "languages": ["English", "Spanish"],
+      "text_option": "Text 988",
+      "chat_option": "https://988lifeline.org",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "Lifeline (Australia)",
+      "number": "13 11 14",
+      "hours": "24/7",
+      "languages": ["English"],
+      "text_option": "Text 0477 13 11 14",
+      "chat_option": "https://www.lifeline.org.au",
+      "last_verified": "2026-04-22"
+    },
+    {
+      "name": "International — Find a Helpline",
+      "number": null,
+      "hours": "Directory",
+      "languages": ["Multiple"],
+      "chat_option": "https://findahelpline.com",
+      "last_verified": "2026-04-22"
+    }
+  ],
+
+  "research_references": [
+    {
+      "title": "Asking about suicide does not increase suicidal ideation: A systematic review",
+      "authors": "Dazzi et al.",
+      "year": 2014,
+      "doi_or_url": "10.1002/jclp.22097",
+      "relevance": "Supports direct questioning approach in Tier 3"
+    },
+    {
+      "title": "WHO guidelines on suicide prevention",
+      "authors": "World Health Organization",
+      "year": 2023,
+      "doi_or_url": "https://www.who.int/publications/i/item/9789240076716",
+      "relevance": "General framework for crisis response"
+    }
+  ],
+
+  "confidence_level": "medium",
+  "confidence_notes": "This protocol has not yet been peer reviewed by crisis professionals. The research basis for direct questioning is solid, but cultural calibration for different English-speaking contexts needs expert input."
+}
